@@ -35,10 +35,6 @@
 
 ## 🖼️ Screenshots
 
-C:\Users\mahto\OneDrive\Pictures\Screenshots\Screenshot 2026-12-05 120233.png 
-C:\Users\mahto\OneDrive\Pictures\Screenshots\Screenshot 2026-12-05 120204.png
-
-
 
 ---
 
